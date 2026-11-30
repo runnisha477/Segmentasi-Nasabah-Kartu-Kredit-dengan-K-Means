@@ -1,0 +1,1 @@
+# Segmentasi-Nasabah-Kartu-Kredit-dengan-K-Means
